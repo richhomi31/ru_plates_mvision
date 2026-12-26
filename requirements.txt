@@ -1,0 +1,13 @@
+torch
+torchvision
+opencv-python
+numpy
+scipy
+Pillow
+python-bidi
+PyYAML
+shapely
+pyclipper
+ninja
+packaging
+easyocr
